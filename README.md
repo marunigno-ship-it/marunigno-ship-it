@@ -3,7 +3,7 @@
 **Independent Researcher in Deterministic Supervisory Robotics & Robot Ethics · Greece**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4100--9881-green)](https://orcid.org/0009-0009-4100-9881)
-https://doi.org/10.5281/zenodo.25655257
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655257.svg)](https://doi.org/10.5281/zenodo.25655257)
 [![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-brightgreen)](https://index.ros.org/p/qerra_core/#jazzy)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
